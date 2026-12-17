@@ -4,7 +4,7 @@ SRC_URI += " file://0001-config-meson-get-cpu_instruction_set-from-meson-opti.pa
 
 STABLE = "-stable"
 BRANCH = "25.11"
-SRCREV = "4f6640ffddd528599c3cb8a62a701a1e4637f046"
+SRCREV = "6953b6da139a83b62c92093aab8e88a5c1e0c042"
 
 PACKAGES =+ "${PN}-examples ${PN}-tools"
 
